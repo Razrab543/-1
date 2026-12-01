@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Столовая №1 — Контакты</title>
+    <link rel="stylesheet" href="dis.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.png">
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RRBNZD1PGG"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-RRBNZD1PGG');
+</script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="logo-block">СТОЛОВАЯ №1</div>
+        <nav class="main-nav">
+            <a href="index.html" class="nav-link">Главная</a>
+            <a href="menu.html" class="nav-link">Меню</a>
+            <a href="cn.html" class="nav-link active">Контакты</a>
+        </nav>
+    </header>
+
+    <main class="content-wrapper">
+        <h2 class="page-title">Контакты и книга отзывов</h2>
+
+        <div class="contacts-container">
+            <!-- Информация о режиме работы -->
+            <div class="info-pane">
+                <h3>Адрес и часы работы</h3>
+                <p><strong>Адрес:</strong> г. Москва, ул. Ленина, д. 1 (у проходной Завода №3)</p>
+                <p><strong>Часы работы:</strong> Пн–Пт: 11:30 — 16:00</p>
+                <p><strong>Выходные:</strong> Суббота, Воскресенье</p>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.752637723973!2d37.62170087620835!3d55.753550503910276!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46b54a50b315e573%3A0xa886bf5a3d9b2e68!2z0JzQvtGB0LrQvtCy0YHQutC40Lkg0JrRgNC10LzQu9GM!5e0!3m2!1sru!2sru!4v1792053984062!5m2!1sru!2sru" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+
+            <!--Форма обратной связи -->
+            <form class="feedback-form" action="#" method="post">
+                <h3>Книга отзывов и предложений</h3>
+                <div class="form-group">
+                    <label for="name">Ваше имя / Товарищ:</label>
+                    <input type="text" id="name" required placeholder="Иванов И.И.">
+                </div>
+                <div class="form-group">
+                    <label for="msg">Ваш отзыв:</label>
+                    <textarea id="msg" rows="4" required placeholder="Выражаю благодарность за вкусный компот!"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Оставить запись в Книге</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Столовая №1. Профсоюз работников общепита. Данный сайт для примера, столовой не существует</p>
+    </footer>
+</body>
+</html>
